@@ -12,6 +12,10 @@
       "status": "sending",
       "postId": "6b2384499e2b71323a1eb2be",
       "channelId": "6af6ef7162b70b94b01912b0"
+    },
+    "tiktok": {
+      "status": "sending",
+      "channelId": "6af6f00962b70b94b0191b28"
     }
   },
   "videoUrl": "https://raw.githubusercontent.com/joleneawy/mana-cart-social-assets/28c9265a1fd17f16f75d049c83bfc521270cc67f/campaigns/485939140/announcement.mp4"
