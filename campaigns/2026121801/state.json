@@ -2,6 +2,11 @@
   "fingerprint": "1a04dbb85a51ec64e38154c443567019363e6a91dbc1c0601573edead9bfc065",
   "releaseId": 2026121801,
   "tag": "regular-buy-mtg-singapore-2026121801",
-  "posts": {},
+  "posts": {
+    "facebook": {
+      "status": "sending",
+      "channelId": "6af6e5f262b70b94b018b1ae"
+    }
+  },
   "videoUrl": "https://raw.githubusercontent.com/joleneawy/mana-cart-social-assets/f738e76edca9882146b6ce7b64c95bb4240513a7/campaigns/2026121801/announcement.mp4"
 }
