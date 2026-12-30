@@ -7,7 +7,7 @@
       "status": "sent",
       "postId": "6b34d4f5131484acae6fec1b",
       "channelId": "6af6e5f262b70b94b018b1ae",
-      "externalLink": "https://facebook.com/1419536927901598_122123544861516707",
+      "externalLink": "https://www.facebook.com/reel/1214718384850795/",
       "sentAt": "2026-12-30T09:55:08.157Z"
     },
     "instagram": {
@@ -20,7 +20,9 @@
     "tiktok": {
       "status": "draft",
       "postId": "6b34d856f4fbbd13cc3f6b03",
-      "channelId": "6b34cbd0ff36e1dda23dddff"
+      "channelId": "6b34cbd0ff36e1dda23dddff",
+      "externalLink": null,
+      "sentAt": null
     }
   },
   "videoUrl": "https://raw.githubusercontent.com/joleneawy/mana-cart-social-assets/773efa437a9c7076b78038bb1524ffd992434423/campaigns/503706184/announcement.mp4"
