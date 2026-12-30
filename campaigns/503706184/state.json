@@ -18,7 +18,8 @@
       "sentAt": "2026-12-30T09:56:11.319Z"
     },
     "tiktok": {
-      "status": "sending",
+      "status": "draft",
+      "postId": "6b34d856f4fbbd13cc3f6b03",
       "channelId": "6b34cbd0ff36e1dda23dddff"
     }
   },
