@@ -1,12 +1,8 @@
 {
-  "fingerprint": "8269c5dd03de8ff2f113268c8726174882abbe454cfd651288ab146ba2045251",
+  "fingerprint": "2ba9b2ab8e07b01642c2b6789d83a8d2ddf3824b24ab45c74cc3bd67605e5a94",
   "releaseId": 503706184,
   "tag": "v2026.12.30",
   "posts": {
-    "tiktok": {
-      "status": "skipped",
-      "reason": "The TikTok Buffer channel is unavailable; Facebook and Instagram will still publish."
-    },
     "facebook": {
       "status": "sent",
       "postId": "6b34d4f5131484acae6fec1b",
